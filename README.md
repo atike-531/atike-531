@@ -1,4 +1,4 @@
-# Hi, I'm Atik Ullah 👋
+# Hi, I'm Atik Chowdhury 👋
 
 Indie game & app developer from Bangladesh — founder of **Global Play Studio**. I design, build and ship products people actually use, from the first line of code to the Play Store listing.
 
